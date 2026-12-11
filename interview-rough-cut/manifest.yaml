@@ -1,0 +1,5 @@
+name: interview-rough-cut
+version: "1.3.0"
+description: "为人物采访和真人口播做内容粗剪，处理重录、口误与多机位同步，交付审片视频或保留原片链接、可继续剪辑的工程。"
+category: media-production
+author: project-maintainers
