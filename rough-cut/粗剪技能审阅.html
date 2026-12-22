@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>健康口播与多机位采访粗剪</title>
+<style>
+:root { color-scheme:light; --ink:#1c2822; --muted:#4c5b52; --paper:#fcfcfa; --line:#dbe3db; --soft:#eef4ed; --accent:#245b43; }
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.72 system-ui,-apple-system,"PingFang SC",sans-serif}
+main{width:min(calc(100% - 36px),850px);margin:48px auto 76px}h1,h2,h3{line-height:1.36}h1{font-size:clamp(28px,5vw,41px);letter-spacing:-.04em;margin:0 0 12px}
+h2{margin:0 0 12px;font-size:24px}h3{margin:16px 0 9px;font-size:18px}section{padding:24px 0;border-bottom:1px solid var(--line);scroll-margin:15px}
+#skill h2+h2{margin-top:25px}#skill h2:not(:first-child){margin-top:24px}p{margin:8px 0 12px}ul{margin:10px 0 14px;padding-inline-start:22px}li{padding-inline-start:4px}li+li{margin-top:7px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;border-bottom:1px solid var(--line);padding:8px 0 16px}
+a{color:var(--accent);text-underline-offset:.18em}a:focus-visible,summary:focus-visible,video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--line)}th{background:var(--soft)}th:first-child{width:26%}
+blockquote{padding:4px 12px;margin:9px 0 16px;border-left:3px solid var(--accent);background:var(--soft)}blockquote p{margin:5px 0}
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}figure{margin:0}figcaption{color:var(--muted);margin-bottom:5px}video{display:block;width:100%;aspect-ratio:16/9;background:#253029}
+details{border-top:1px solid var(--line);padding:8px 0;scroll-margin:15px}summary{cursor:pointer;padding:2px 0}pre,code{overflow-wrap:anywhere}pre{white-space:pre-wrap;background:var(--soft);padding:12px}.reference{padding:4px 8px 8px 14px}
+@media(max-width:620px){main{margin-top:27px}.samples{grid-template-columns:1fr}th,td{padding-inline:8px}}
+</style>
+</head>
+<body><main>
+<h1>健康口播与多机位采访粗剪</h1>
+<nav aria-label="目录"><a href="#skill">技能正文</a><a href="#invocation">调用词</a><a href="#examples">样片</a><a href="#references">参考文件</a></nav>
+<section id="skill" aria-label="技能正文">
+<h2>1. 接单与预检</h2>
+<ul><li>
+<p><strong>本条要求</strong>看我在对话框里怎么说，已经给过<strong>栏目要求</strong>就沿用，两者都没说的按<strong>技能默认</strong>。</p>
+</li><li>
+<p><strong>默认剪法</strong>。剪整条、用极简口语、沿用原画幅、无前导。</p>
+</li><li>
+<p><strong>默认交付</strong>。一份不压字幕的粗剪 MP4，用来审片或转交精剪。另交一份可连回原片、能改切点的工程。</p>
+</li><li>
+<p>缺必要信息时集中问一次，按要求停在约定节点。</p>
+</li><li>
+<p><strong>原片预检</strong>按<a href="#execution">预检说明</a>检查原片。逐路试听机内声和外录，选能收全所选问答的主声，查串音、漏录和爆音。干净声少处理。原片和已有工程只读，工作副本保留与原片的对应关系。</p>
+</li><li>
+<p><strong>确认交接</strong>。沿用已约定的工程软件和版本。未知时集中问一次，先做不依赖工程格式的步骤。跨工具精剪时，另确认接手工具。</p>
+</li></ul>
+
+<h2>2. 剪对白和选镜</h2>
+<ul><li>
+<p><strong>极简口语</strong>按<a href="#dialogue">对白和前导取舍</a>去掉场外口令、废弃重录、口误、无意义填音和停顿，保住完整字头、句尾、正常接话及医学限定。</p>
+</li><li>
+<p>转写用于找位置，删留和字幕以原声为准。转写失败标明卡点，已核对的工作继续。</p>
+</li><li>
+<p><strong>多机位</strong>先核实人物和前、中、后的声画同步。说话人或单景同期拿不准，用已核准的同期双人景。没有可靠画面时标源时码待核。</p>
+</li><li>
+<p><strong>同期反应</strong>只给画面清楚、表情贴合的真实同期反应，动作看完整再切回，发言人声音保持连续。见<a href="#multicam">多机位参考</a>、<a href="#solo">单机位参考</a>和<a href="#examples">对比样片</a>。</p>
+</li><li>
+<p><strong>制片确认点</strong>。常规删减直接做。整问取舍、前导会改变原意、医学原话存疑时，保留原话和源时码，集中请制片判断。</p>
+</li></ul>
+
+<h2>3. 验收与交付</h2>
+
+<p><strong>按用途交付</strong></p>
+
+<table><thead><tr><th>用途</th><th>交付</th></tr></thead><tbody><tr><td>审片</td><td>不压字幕的粗剪 MP4。</td></tr><tr><td>继续改切点</td><td>目标软件可编辑工程或经实测可导入的时间线，保留原片链接和切点两侧素材，多机位另留同期源序列。</td></tr><tr><td>跨工具精剪</td><td>按接手工具提供文件。只做字幕、图文包装时，交净版 MP4 和对齐的独立字幕。</td></tr></tbody></table>
+
+<p>视频、字幕、工程用同一版切点。见<a href="#execution">交付说明</a>。</p>
+
+<p><strong>成片回看</strong></p>
+
+<p>正常速度看听，查切口吞字、残留填音、重复起句、声画错位、黑场、音量突变、字幕错位和结尾骤断。疑点回原片。画面或声音有明显问题时，修完再验。</p>
+
+<p><strong>工程试改</strong></p>
+
+<p>工程在指定软件打开、重连、拖切点、独立调主声，多机位试换同期角度，保存副本重开。未实测标待验。<a href="#execution">返修记录</a>留在工作目录。开启试用时附<a href="#feedback">反馈单</a>。</p>
+</section><section id="invocation">
+<h2>WorkBuddy 调用词</h2>
+
+<p>选「健康口播与多机位采访粗剪」，添加原片或工作区路径。</p>
+
+<h2>日常用</h2>
+
+<blockquote>
+<p>@原片，帮我粗剪，交审片视频和可改切点的工程。</p>
+</blockquote>
+
+<p>栏目已经定了工程软件就沿用。没定时，WorkBuddy 问「这条工程要在哪个软件、哪个版本里继续改？」</p>
+
+<h2>本条有变化</h2>
+
+<blockquote>
+<p>@原片，只剪第二问，加一段前导。交审片视频和可改切点的工程。</p>
+</blockquote>
+
+<h2>PR 粗剪，剪映精剪</h2>
+
+<blockquote>
+<p>@原片，粗剪后给我可改切点的 PR 工程。再给剪映一份不压字幕的 MP4 和对齐的 SRT。</p>
+</blockquote>
+
+<p>只审片、必留必删或要改画幅时，补一句即可。</p>
+</section><section id="examples">
+<h2>前后对比样片</h2>
+
+<h3>唐莎｜极简口语</h3><div class="samples"><figure><figcaption>处理前</figcaption><video aria-label="唐莎｜极简口语 处理前" controls playsinline preload="metadata" src="references/samples/tangsha-filler-before.mp4"></video></figure><figure><figcaption>处理后</figcaption><video aria-label="唐莎｜极简口语 处理后" controls playsinline preload="metadata" src="references/samples/tangsha-filler-after.mp4"></video></figure></div>
+<ul><li>
+<p><a href="references/samples/tangsha-filler-before.mp4">处理前</a>取 V5 成片 00:27.000–00:33.134。主持人问完「为什么会绝经呢」，医生回答前有一声单独的「啊」。</p>
+</li><li>
+<p><a href="references/samples/tangsha-filler-after.mp4">处理后</a>取 V6 成片 00:27.000–00:32.600。只收掉 V5 的 00:29.296–00:29.830，留下约 0.2 秒换人气口，问句和回答起句完整。先听前版的填音，再听后版有没有接得太急、有没有吞掉第一字。</p>
+</li></ul>
+
+<h3>郑颖｜短切听者的同期反应</h3><div class="samples"><figure><figcaption>处理前</figcaption><video aria-label="郑颖｜短切听者的同期反应 处理前" controls playsinline preload="metadata" src="references/samples/zhengying-reaction-before.mp4"></video></figure><figure><figcaption>处理后</figcaption><video aria-label="郑颖｜短切听者的同期反应 处理后" controls playsinline preload="metadata" src="references/samples/zhengying-reaction-after.mp4"></video></figure></div>
+<ul><li>
+<p><a href="references/samples/zhengying-reaction-before.mp4">处理前</a>使用发言人的单人画面。医生的这一句从头到尾可听清。</p>
+</li><li>
+<p><a href="references/samples/zhengying-reaction-after.mp4">处理后</a>在样片 00:02.10–00:03.80 留给主持人，约 1.7 秒，让抬眼、点头再抬回的动作看完整，随后切回医生收住句尾。前后两版原声完全一致。</p>
+</li><li>
+<p>取自医生机位 C0009 的 00:34.000–00:38.533。主持人机位 C0033 的反应从约 00:28.818 起用 51 帧（样片 30 fps）。重点看反应是否在当下发生、动作是否读得清、回到医生是否及时。</p>
+</li></ul>
+
+<h3>郑颖｜说话人未确认</h3><div class="samples"><figure><figcaption>旧规则复现</figcaption><video aria-label="郑颖｜说话人未确认 旧规则复现" controls playsinline preload="metadata" src="references/samples/zhengying-unknown-speaker-before.mp4"></video></figure><figure><figcaption>处理后</figcaption><video aria-label="郑颖｜说话人未确认 处理后" controls playsinline preload="metadata" src="references/samples/zhengying-unknown-speaker-after.mp4"></video></figure></div>
+<ul><li>
+<p><a href="references/samples/zhengying-unknown-speaker-before.mp4">旧规则复现</a>在主持人尚未讲完时切到了医生。</p>
+</li><li>
+<p><a href="references/samples/zhengying-unknown-speaker-after.mp4">修正后</a>约 00:08.69–00:13.82 使用同期双人景，医生接话后再切医生。用同一段原片模拟缺失说话人标签，两版原声相同。</p>
+</li></ul>
+</section><section id="references"><h2>参考文件</h2><details id="dialogue"><summary>对白和前导取舍</summary><div class="reference">
+<h2>删什么、留什么</h2>
+<ul><li>
+<p>从首句有效表达或能独立成立的提问、交流开始。清理拍摄准备、场外口令、废弃重录、明显口误和无信息的重复起句。几遍重录优先选语义完整、收音清楚、表情动作贴合对白的一遍。整场访谈盘点各问答的去留，分条以约定范围为准。</p>
+</li><li>
+<p><strong>极简口语</strong>逐句收掉能独立移除的「嗯、啊、呃」、无信息的重复起句、拖尾和空停。留完整字头和尾音、必要换气、正常接话，以及承载语义或情绪的停顿。</p>
+</li><li>
+<p>先听前后句再判定重复。「……五寸。五寸是多少呢？」前后各有作用。「对啊」等有同意或承接含义的词按语义留。小于 0.5 秒的疑似叠字、低置信识别、贴着正文的填音要逐处试听。1.2 秒可用来找长停顿候选。</p>
+</li><li>
+<p>医学结论与原话中的适用条件、剂量和单位、期限、例外、禁忌、就医提示一起保留。定稿可帮助辨术语，以听实的原声为准。校字保留词时码，不替说话人补结论。存疑标源时码，交医生或当事人核对。</p>
+</li><li>
+<p>切口可先试留 80–150 毫秒，结尾可先试留 0.35–0.55 秒，以实听及动作收稳为准。拖尾碰到场外口令时重找切点。原片只有被打断的半句时标源时码待核。</p>
+</li></ul>
+
+<h2>前导小片</h2>
+
+<p>开启后从真实问题、论点或互动挑一小段前置。用原话，正文接得上、能回应。前置会丢必要前提、歪曲问答或造成无意义重复时另选片段；没有合适内容就说明。保留前导原片时码及正文呼应位置。</p>
+<p><a href="references/rough-cut-rules.md">打开原文件</a></p></div></details><details id="solo"><summary>单机位参考</summary><div class="reference">
+<ul><li>
+<p>单人口播按话题与重录分出可用遍次。坐姿看视线、手位和道具，站姿看走位与手势。尽量在动作收稳或句意转折处落刀，避开用突然放大掩盖接缝。</p>
+</li><li>
+<p>单机位双人访谈保留能看懂的接话和互动。同一文件提供声画时用同一源入点，独立录音先按<a href="#multicam">同期核对</a>核实偏移与覆盖。多段原片无法共用同一主声时，分开做清单或在指定软件组接。</p>
+</li></ul>
+<p><a href="references/solo-speaking.md">打开原文件</a></p></div></details><details id="multicam"><summary>多机位访谈专项</summary><div class="reference">
+<h2>确认同期</h2>
+<ul><li>
+<p>用预览图标主持人、嘉宾与全景。自动分人和近场音量只用于找候选，回原片看实际开口、听声线和句子。说话人未确认，只能用已核准、能看清双方的同期全景。</p>
+</li><li>
+<p>副机位源时间＝主收音源时间＋该路偏移。对照波形和可见口型核对前、中、后，记录偏移适用区间和缺口。偏移变化就分段核准。缺少核准区间、画面越界或没有可信全景时，停在待核时码。</p>
+</li></ul>
+
+<h2>选反应和接话</h2>
+<ul><li>
+<p>一人讲话时可短切到听者的<strong>真实同期反应</strong>。优先选观众看得出来的当下变化，比如听到意外信息时扬眉、被例子逗笑，或理解后点头。只用画面清楚且表情贴合对白的片段。只有静看、反应没来或已结束时，继续用发言人或同期双人景。避开看稿、走神、失焦、遮挡、语境不合和他人明显开口却与原声错位。禁止挪用其他时刻的表情充当同期反应。</p>
+</li><li>
+<p>发言人的声音连续。卡在触发反应的那句话附近，留够时间让观众看完整个反应，动作收住后再回到发言人，避免点头或笑容还没看清就切走。可按气口略早或略晚换画面，但别遮住关键表情、口型或真实接话，也别让人误以为听者在说这句。真实插话、短反问和抢话按原意留清楚。</p>
+</li><li>
+<p>同期全景可交代关系、承接快问快答或衔接跳切。按正常速度看片，反应长度由内容、表情和声音决定。选镜后过<a href="#execution">执行检查</a>。</p>
+</li></ul>
+<p><a href="references/three-camera.md">打开原文件</a></p></div></details><details id="execution"><summary>执行检查</summary><div class="reference">
+<h2>1. 预检</h2>
+
+<p>逐路听机内声和外录，主声要清楚覆盖问答。干净轨免强降噪，底噪重先找外录。确认横竖、画面方向、画幅和帧率，保留源素材。用实际可用的工具对声音波形和可见口型，记录主声区间与各路画面偏移。</p>
+
+<h2>2. 定切点</h2>
+
+<p>以主收音为时间轴，复用同源逐词转写。云转写只在本条允许时使用。失败说明卡在哪，已核对的内容继续做，别悄悄换转写工具。前导或分条保留源时码，按实际播放顺序安排。</p>
+
+<h2>3. 生成清单并校正选镜</h2>
+
+<p>需要自动选镜时，将时间线和核准证据按 <a href="#camera-plan">选镜数据格式</a> 交给 <code>scripts/check_camera_plan.py</code> 检查。只有返回通过才能导出。未知说话人可用核准的双人全景，无安全镜头的区间留待核。反应镜头须有同期画面证据。</p>
+
+<h2>4. 按用途交付</h2>
+
+<p>结构检查、实际回放、目标软件实测分别记录。</p>
+<ul><li>
+<p><strong>改原切点</strong>。用目标软件的原生工程，或能实测导入并重连原片的交换格式。以 Premiere Pro 为例，能交 <code>.prproj</code> 时随工程给可访问的素材。用兼容 XML 交接时也要带原片或可访问的素材路径，导入后试改切点和换同期机位。</p>
+</li><li>
+<p><strong>跨工具包装</strong>。沿用审片的净版 MP4，另交与它对齐的独立字幕（接手工具支持时用 SRT）。如果接手方还要改原切点，另按该软件和版本验证可编辑时间线。</p>
+</li></ul>
+
+<h2>5. 返修记录</h2>
+
+<p>工作目录保留源文件映射、选镜检查结果、交付版本及待核时码。目标软件内实际打开、重连、改切点、换机位的结果分别记录。</p>
+<p><a href="references/execution.md">打开原文件</a></p></div></details><details id="camera-plan"><summary>选镜数据格式</summary><div class="reference">
+<p><code>python scripts/check_camera_plan.py plan.json</code></p>
+<ul><li>
+<p><code>cameras</code> 按机位存 <code>wide</code>、<code>duration</code> 和 <code>verified</code>。<code>verified</code> 每条含主声 <code>start</code>、<code>end</code> 和画面 <code>offset</code>，只填已核准的同期区间。</p>
+</li><li>
+<p><code>speaker_cameras</code> 只填已核准的人物与单人机位映射。</p>
+</li><li>
+<p><code>keep</code> 是按成片顺序排好的主声保留区间，逐条含 <code>start</code>、<code>end</code>。</p>
+</li><li>
+<p><code>shots</code> 每条含主声 <code>start</code>、<code>end</code>、<code>camera</code>、<code>video_start</code>、<code>speaker</code>。不明说话人填 <code>null</code>。反应镜头另填 <code>reaction_checked: true</code>，仅用于已看片确认的真实反应。</p>
+</li></ul>
+
+<p>程序检查计划与证据的一致性。从哪里切、反应是否合适、是否真正同步，仍须对照素材确认。</p>
+<p><a href="references/camera-plan.md">打开原文件</a></p></div></details><details id="feedback"><summary>同事试用反馈</summary><div class="reference">
+<p>开启试用时，带入技能版本、素材代号、目标软件版本和<a href="#execution">实测结果</a>，由接手同事补三行。</p>
+<ul><li>
+<p>这版能直接精剪、小改可用，还是要重剪？实际还花了多久？</p>
+</li><li>
+<p>哪一处剪得好，哪一处需要改？附成片时码，优先记录误删、错口型、切换生硬或反应拖长。</p>
+</li><li>
+<p>工程能否在目标软件重连原片并实际改切点？卡在哪一步？</p>
+</li></ul>
+<p><a href="references/trial-feedback.md">打开原文件</a></p></div></details></section>
+</main>
+<script>
+const players = [...document.querySelectorAll('video')];
+for (const player of players) player.addEventListener('play', () => players.forEach(other => { if (other !== player) other.pause(); }));
+const openReference = () => {const item = document.getElementById(location.hash.slice(1)); if(item?.tagName === 'DETAILS') item.open = true;};
+window.addEventListener('hashchange', openReference);
+openReference();
+</script>
+</body></html>
